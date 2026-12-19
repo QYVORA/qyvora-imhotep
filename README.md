@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/imhotep.png" alt="IMHOTEP" width="240">
+</p>
+
 # Imhotep
 
 > **Offline cloud snapshot analysis framework.**
@@ -64,8 +68,7 @@ imhotep assess snapshot.sim.json
 ```
 
 The interactive console is retired and unavailable in this release. The
-per-tool TUI is excluded from builds (`//go:build ignore`) pending the redirect
-of qyvora-tui to the future AI orchestration layer; a bare invocation prints
+per-tool TUI is excluded from builds (`//go:build ignore`) per Decision D1 (2026-12-19): frameworks are one-shot CLIs and the interactive TUI belongs exclusively to qyvora-ai; a bare invocation prints
 CLI usage. Use the one-shot commands above.
 
 Machine-readable output:
